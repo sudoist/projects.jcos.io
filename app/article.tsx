@@ -1,5 +1,6 @@
 import type { Project } from "@/.contentlayer/generated";
 import Link from "next/link";
+import React from "react";
 
 type Props = {
 	project: Project;
@@ -40,17 +41,25 @@ export const Article: React.FC<Props> = ({ project, views }) => {
 				<p className="z-20 mt-4 text-sm  duration-1000 text-zinc-400 group-hover:text-zinc-200"
 					 dangerouslySetInnerHTML={{ __html: project.description }}>
 				</p>
-				<h4 className="mt-8 z-20 text-xl font-medium duration-1000 lg:text-xl text-zinc-200 group-hover:text-white font-display">
-					{project.previewTitle}:
-				</h4>
-				<div
-					className="mx-auto mt-2 grid max-w-lg grid-cols-2 items-center gap-x-8 gap-y-8 sm:max-w-xl sm:grid-cols-3 sm:gap-x-10 sm:gap-y-4 lg:max-w-4xl lg:grid-cols-4">
-					{project.preview.map((item: any) => (
-						<div className="text-sm text-center text-gray-200">
-							{item.name as string}
-						</div>
-					))}
-				</div>
+				{project.previewTitle && (
+					<h4 className="mt-8 z-20 text-xl font-medium duration-1000 lg:text-xl text-zinc-200 group-hover:text-white font-display">
+						{project.previewTitle as string}
+					</h4>
+				)}
+				{project.preview && project.preview.length > 0 && (
+					<div
+						className="mx-auto mt-2 grid max-w-lg grid-cols-4 items-center gap-x-8 gap-y-8 sm:max-w-xl sm:grid-cols-6 sm:gap-x-10 sm:gap-y-4 lg:max-w-4xl lg:grid-cols-4"
+					>
+						{project.preview.map((item: any) => (
+							<div
+								key={item.name}
+								className="text-sm text-center text-gray-200"
+							>
+								{item.name as string}
+							</div>
+						))}
+					</div>
+				)}
 
 			</article>
 		</Link>

@@ -36,18 +36,30 @@ export default async function PostPage({ params }: Props) {
         <Mdx code={project.body.code} />
 
         {/* Logo cards */}
-        <ul role="list" className="grid grid-cols-2 gap-x-6 gap-y-8 2xs:grid-cols-3 xs:grid-cols-4 xl:gap-x-8">
-          {project.stack.map((item: any) => (
-            <li className="overflow-hidden rounded-xl border border-gray-200">
-              <div className="flex items-center gap-x-4 border-b border-gray-900/5 bg-gray-50 p-6">
-                <img src={item.src as string} alt={item.alt as string}
-                     className="flex-none rounded-lg object-cover"/>
-              </div>
-              <div className="mt-2 -ml-3 text-sm text-center font-medium text-gray-900">{item.name as string}</div>
-            </li>
-
-          ))}
-        </ul>
+        {project.stack && project.stack.length > 0 && (
+            <ul
+                role="list"
+                className="grid grid-cols-2 gap-x-6 gap-y-8 2xs:grid-cols-3 xs:grid-cols-4 xl:gap-x-8"
+            >
+              {project.stack.map((item: any) => (
+                  <li
+                      key={item.name}
+                      className="overflow-hidden rounded-xl border border-gray-200"
+                  >
+                    <div className="flex items-center gap-x-4 border-b border-gray-900/5 bg-gray-50 p-6">
+                      <img
+                          src={item.src as string}
+                          alt={item.alt as string}
+                          className="flex-none rounded-lg object-cover"
+                      />
+                    </div>
+                    <div className="mt-2 -ml-3 text-sm text-center font-medium text-gray-900">
+                      {item.name as string}
+                    </div>
+                  </li>
+              ))}
+            </ul>
+        )}
       </article>
     </div>
   );
