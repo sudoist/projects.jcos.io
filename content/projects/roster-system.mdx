@@ -1,72 +1,7 @@
 ---
 title: "Random Roster Generator"
-description: A dashboard for admins to add employees and create work shifts.
+description: "A workforce scheduling system that automatically assigns employee shifts and days off from monthly manpower schedules."
 date: "2020-05-13"
-previewTitle: Tech Stack
-url: https://hr2.projects.jcos.io
-repository: tigasoft/rp-aeroplate-awu.org.ph
-preview: [
-           {
-               name: "Bootstrap",
-           },
-           {
-               name: "Laravel",
-           },
-           {
-               name: "MySQL",
-           },
-       ]
-stack: [
-           {
-               name: "HTML",
-               src: "/images/logos/html5.svg",
-               alt: "HTML",
-           },
-           {
-               name: "CSS",
-               src: "/images/logos/css.svg",
-               alt: "CSS",
-           },
-           {
-               name: "Bootstrap",
-               src: "/images/logos/bootstrap.svg",
-               alt: "Bootstrap",
-           },
-           {
-               name: "PHP",
-               src: "/images/logos/php.svg",
-               alt: "PHP",
-           },
-           {
-               name: "Laravel",
-               src: "/images/logos/laravel.svg",
-               alt: "Laravel",
-           },
-           {
-               name: "MySQL",
-               src: "/images/logos/mysql.svg",
-               alt: "MySQL",
-           },
-           {
-               name: "Docker",
-               src: "/images/logos/docker.svg",
-               alt: "Docker",
-           },
-           {
-               name: "Git",
-               src: "/images/logos/git.svg",
-               alt: "Git",
-           },
-           {
-               name: "GitHub",
-               src: "/images/logos/github.svg",
-               alt: "GitHub",
-           },
-       ]
-filter: {
-               type: "fullstack",
-               stack: "php",
-        }
 published: true
 ---
 
@@ -74,31 +9,28 @@ published: true
 
 ## Summary
 
-This is a web application that gives the admins the ability to add employees into the system and manage their 201 Files.
+A workforce scheduling application built for a company operating around the clock.
 
-One of the most complex part of this project is the assignment of schedule for employees.
+Managing employee shifts and days off was a tedious monthly process. The company received employee schedules from a manpower agency and needed to manually organize the available employee pools into the required shifts.
 
-The company is running on 24/7 operation thus managing their employees’ shifts was tedious.
+I built a system that accepts the monthly schedule as an input and automatically assigns employees to shifts and days off based on the available workforce.
 
-They needed a solution that accepts the monthly schedule from Manpower Agency which automatically assigns the employee pools to shifts and day offs.
+Instead of manually preparing the roster each month, administrators can upload the current schedule and let the system generate the assignments.
 
-When launched this saves them a lot of time every month since they only need to upload the current schedule for the current month and the app does the assignments.
+This significantly reduced the amount of manual work required for monthly scheduling.
 
-- UI framework for this project is [Bootstrap](https://getbootstrap.com/)
-- API built with [Laravel](https://laravel.com/)
+## My Role
 
-### For inquiries and more details, [please contact me](https://projects.jcos.io/contact).
+I designed and built the application and the scheduling workflow, including the administrative interface, employee management, schedule processing, and automated shift assignment.
 
+The most complex part of the project was developing the scheduling logic to handle the company's 24/7 operating requirements and generate usable rosters from the manpower agency's monthly schedule.
 
 ## Sample Screens
 
-### Input excel file
+### Input Schedule
 
-![Alt text](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1712138956/projects.jcos.io/rqvbc8jjmy08q2hm9rkl.png "Input excel file")
+![Input Schedule](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1712138956/projects.jcos.io/rqvbc8jjmy08q2hm9rkl.png)
 
-### Schedule generated from excel file
+### Generated Schedule
 
-![Alt text](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1712138851/projects.jcos.io/qyeqbepn3cwjz5mnikus.png "Schedule generated from excel file")
-
-
-## Built with
+![Generated Schedule](https://res.cloudinary.com/langitlupakintoncloud/image/upload/v1712138851/projects.jcos.io/qyeqbepn3cwjz5mnikus.png)

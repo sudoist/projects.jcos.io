@@ -18,6 +18,7 @@ const selectedProjects = [
   "winled",
   "beepo-middleware",
   "atm-safe",
+  "roster-system",
 ];
 
 export default function Home() {
