@@ -29,11 +29,7 @@ export const Article: React.FC<Props> = ({ project, views }) => {
 						<div className="flex-none rounded-full bg-emerald-500/20 p-1">
 							<div className="h-1.5 w-1.5 rounded-full bg-emerald-500"></div>
 						</div>
-					) : (
-						<div className="flex-none rounded-full bg-gray-500/20 p-1">
-							<div className="h-1.5 w-1.5 rounded-full bg-gray-500"></div>
-						</div>
-					)}
+					) : null}
 				</div>
 				<h2 className="z-20 text-xl font-medium duration-1000 lg:text-3xl text-zinc-200 group-hover:text-white font-display">
 					{project.title}
