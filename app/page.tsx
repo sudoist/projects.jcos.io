@@ -8,12 +8,16 @@ const currentProjects = [
   "qard-codes",
   "reply-to-chat",
   "clinic-booking-ai",
-  "insurance-pricing-poc",
   "tigaevents",
+  "tigakyu",
+  "fueltracker-ph",
+  "its-more-pun",
   "tigasoft",
 ];
 
 const selectedProjects = [
+  "insurance-pricing-poc",
+  "charts-analytics",
   "lms-laravel",
   "winled",
   "beepo-middleware",
@@ -93,8 +97,7 @@ export default function Home() {
               </h3>
 
               <p className="mt-2 text-zinc-400">
-                Earlier projects that shaped how I approach software development
-                and consulting.
+                Selected professional and consulting projects across different industries.
               </p>
             </div>
 
@@ -115,7 +118,7 @@ export default function Home() {
                 <section>
                   <div className="mb-8">
                     <h3 className="text-2xl font-bold tracking-tight text-zinc-100">
-                      Other Projects
+                      Project Archive
                     </h3>
                   </div>
 
