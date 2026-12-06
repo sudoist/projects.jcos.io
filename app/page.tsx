@@ -11,6 +11,7 @@ const currentProjects = [
   "tigaevents",
   "tigakyu",
   "fueltracker-ph",
+  "sun-goals",
   "its-more-pun",
   "tigasoft",
 ];
