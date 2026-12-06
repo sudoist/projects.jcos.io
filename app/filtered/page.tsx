@@ -17,23 +17,17 @@ export default function Home() {
  
   const stack = searchParams.get('stack')
 
-  const featured = allProjects.find((project) => project.slug === "lms-laravel")!;
-  const top2 = allProjects.find((project) => project.slug === "ordering-poc")!;
-  const top3 = allProjects.find((project) => project.slug === "payroll-laravel")!;
   const sorted = allProjects
       .filter((p) => p.published)
       .filter(
           (project) =>
-              project.slug !== featured.slug &&
-              project.slug !== top2.slug &&
-              project.slug !== top3.slug &&
-              project.filter.type === type &&
-              project.filter.stack === stack,
+              (!type || project.filter?.type === type) &&
+              (!stack || project.filter?.stack === stack),
       )
       .sort(
           (a, b) =>
-              new Date(b.date ?? Number.POSITIVE_INFINITY).getTime() -
-              new Date(a.date ?? Number.POSITIVE_INFINITY).getTime(),
+              (b.date ? new Date(b.date).getTime() : 0) -
+              (a.date ? new Date(a.date).getTime() : 0),
       );
 
   return (
@@ -46,12 +40,12 @@ export default function Home() {
           </h2>
           <p className="mt-4 text-zinc-400">
             Filtered work and personal projects are listed below. &nbsp;
-            <Link href="https://projects.jcos.io/" className="duration-200 text-zinc-400 hover:text-zinc-100 underline">Click here for the default list.</Link>
+            <Link href="/" className="duration-200 text-zinc-400 hover:text-zinc-100 underline">Click here for the default list.</Link>
           </p>
         </div>
         {/* <div className="w-full h-px bg-zinc-800" /> */}
           <h2 className="text-center text-2xl font-bold tracking-tight text-zinc-100 sm:text-3xl">
-            Filtered for {type?.toUpperCase()}{"(" + stack?.toUpperCase() + ")"}
+            {[type, stack].filter(Boolean).length ? `Filtered for ${[type, stack].filter(Boolean).join(" / ").toUpperCase()}` : "All projects"}
           </h2>
         {/* <div className="hidden w-full h-px md:block bg-zinc-800" /> */}
 

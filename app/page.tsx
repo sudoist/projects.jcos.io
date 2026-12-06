@@ -11,6 +11,7 @@ const currentProjects = [
   "tigaevents",
   "tigakyu",
   "fueltracker-ph",
+  "sun-goals",
   "its-more-pun",
   "tigasoft",
 ];
@@ -45,8 +46,8 @@ export default function Home() {
       .filter((project) => !groupedSlugs.has(project.slug))
       .sort(
           (a, b) =>
-              new Date(b.date ?? Number.POSITIVE_INFINITY).getTime() -
-              new Date(a.date ?? Number.POSITIVE_INFINITY).getTime(),
+              (b.date ? new Date(b.date).getTime() : 0) -
+              (a.date ? new Date(a.date).getTime() : 0),
       );
 
   return (

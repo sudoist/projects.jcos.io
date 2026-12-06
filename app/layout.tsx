@@ -9,18 +9,18 @@ export const metadata: Metadata = {
     default: "projects.jcos.io",
     template: "%s | projects.jcos.io",
   },
-  description: "Co-founder of unkey.dev and founder of planetfall.io",
+  description: "Selected software projects, consulting work and personal applications by an independent software consultant.",
   openGraph: {
     title: "projects.jcos.io",
     description:
-      "Co-founder of unkey.dev and founder of planetfall.io",
+      "Selected software projects, consulting work and personal applications by an independent software consultant.",
     url: "https://projects.jcos.io",
     siteName: "projects.jcos.io",
     images: [
       {
         url: "https://res.cloudinary.com/langitlupakintoncloud/image/upload/w_800/hugo/jcos.io/logo512x512_ghwawd.png",
-        width: 1920,
-        height: 1080,
+        width: 800,
+        height: 800,
       },
     ],
     locale: "en-US",
@@ -62,7 +62,7 @@ export default function RootLayout({
         <Analytics />
       </head>
       <body
-        className={`bg-black ${process.env.NODE_ENV === "development" ? "debug-screens" : undefined
+        className={`bg-black ${process.env.NODE_ENV === "development" ? "debug-screens" : ""
           }`}
       >
 
