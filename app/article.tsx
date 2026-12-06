@@ -20,7 +20,7 @@ export const Article: React.FC<Props> = ({ project, views }) => {
 								)}
 							</time>
 						) : (
-							<span>SOON</span>
+							<span>{project.url ? "LIVE" : "PROJECT"}</span>
 						)}
 					</span>
 
