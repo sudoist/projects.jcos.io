@@ -13,7 +13,7 @@ pnpm dev
 
 Run `pnpm build` to verify the production build. Project entries live in `content/projects`; featured project slugs are configured in `app/page.tsx`.
 
-Optional Beam Analytics tracking is enabled only when `NEXT_PUBLIC_BEAM_TOKEN` is configured.
+TigaInsights tracking is included in the global site head.
 
 ## Credits
 
